@@ -10,7 +10,7 @@ $:** 658.**
 
 
 
-**Leggin deportivo. **
+**Leggin deportivo.**
 
 **Colores disponibles**: Negro, azul y rojo.
 
