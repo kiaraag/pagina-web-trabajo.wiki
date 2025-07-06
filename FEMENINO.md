@@ -7,6 +7,7 @@ Colores disponibles: Negro, rosa pastel, azul marino y rojo.
 $: 658.
 
 
+
 Leggin deportivo. 
 
 Colores disponibles: Negro, azul y rojo.
@@ -14,6 +15,7 @@ Colores disponibles: Negro, azul y rojo.
 ![pagina web 2 0](https://github.com/user-attachments/assets/90b2f491-2452-4fa8-a475-4a447c04c8ad)
 
 $: 500.
+
 
 
 Top deportivo.
